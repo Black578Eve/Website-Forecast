@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 from sklearn.tree import DecisionTreeRegressor
-from sklearn.ensemble import Random forest regressor
+from sklearn.ensemble import RandomForestRegressor
 from sklearn.ensemble import GradientBoostingRegressor
 from xgboost import XGBRegressor
 from sklearn.model_selection import train_test_split
