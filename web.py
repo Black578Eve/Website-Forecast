@@ -36,7 +36,7 @@ st.write(df.groupby("Adverts")["Visitors"].mean())
 X = df[["Day", "Weekend", "Adverts"]]
 y = df["Visitors"]
 
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42, shuffle= False)
 
 model = DecisionTreeRegressor(random_state=42)
 model.fit(X_train, y_train)
