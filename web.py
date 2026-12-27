@@ -17,7 +17,7 @@ df = pd.DataFrame({
     "Visitors": [120,110,180,130,200,320,300,125,190,135,210,140,340,310,130,120,195,140,215,350]
 })
 
-st.write(df)
+with st.expander("Visitors Records"): st.dataframe(df)
 st.divider()
 
 # TIME SERIES
