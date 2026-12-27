@@ -90,7 +90,7 @@ r4= r2_score(y_test,pred4)
 
 st.subheader("Result🚦")
 st.write("MAE:", round(mae4), "visitors")
-st.write("Root Grad:", round(rmse4))
+st.write("Root Boost:", round(rmse4))
 st.write("Coefficient:", round(r4))
 st.divider()
 
